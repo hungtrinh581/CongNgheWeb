@@ -1,0 +1,24 @@
+:root {
+    --color-primary:   #6366f1;
+    --color-secondary: #8b5cf6;
+    --color-dark:      #1e293b;
+    --color-light:     #f8fafc;
+    --color-text:      #334155;
+    --color-text-light:#64748b;
+    --color-border:    #e2e8f0;
+    --color-white:     #ffffff;
+
+    --font-main: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,.10);
+    --shadow-md: 0 4px 16px rgba(0,0,0,.10);
+    --shadow-lg: 0 10px 40px rgba(0,0,0,.15);
+
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+
+    --transition:    0.3s ease;
+    --max-width:     1200px;
+    --header-height: 70px;
+}
